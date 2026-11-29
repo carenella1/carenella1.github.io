@@ -13,6 +13,9 @@
 //   - No Person schema and no `about` link to the site's Person entity, so
 //     Google's knowledge graph isn't handed the full name as an alias of
 //     "Chase Arenella" (see the note in lib/entity.js).
+//   - No profile links (YouTube, Substack, GitHub, X): they tie the full
+//     name to the user's accounts. Images stay on purpose. The portrait and
+//     video thumbnails hold spots in full-name image results.
 //
 // Run: node scripts/build-name-page.js
 const fs = require("fs");
@@ -29,13 +32,6 @@ const FULL_NAME = "Chase Scott Arenella";
 const TITLE = `${FULL_NAME} — Leadership, Systems Thinking & AI`;
 const DESCRIPTION = `${FULL_NAME} writes about AI-augmented leadership, systems thinking, and decision-making under pressure. Latest videos, articles, and projects.`;
 const HERO_IMAGE = "chase-arenella-leadership-executive-01.jpg";
-
-const PROFILES = [
-  ["https://www.youtube.com/@ChaseOfSpadez", "YouTube"],
-  ["https://aiproductivityguide.substack.com/", "Substack — AI Productivity Lab"],
-  ["https://github.com/Carenella1", "GitHub"],
-  ["https://x.com/ChaseAIHub", "X"],
-];
 
 function articleNumber(slug) {
   return Number(slug.split("-")[0]) || 0;
@@ -150,11 +146,6 @@ ${articleItems}
 <li><a href="/leadership.html">AI-augmented leadership</a> — decision loops, feedback design, and keeping humans accountable for the calls that matter.</li>
 <li><a href="/gaming.html">Gaming strategy</a> — what competitive play teaches about adapting under pressure.</li>
 <li><a href="/projects.html">Projects</a> and the <a href="/chase-systems-lab/">Systems Lab</a> — automation and agentic-workflow experiments.</li>
-</ul>
-
-<h2>Profiles</h2>
-<ul>
-${PROFILES.map(([href, label]) => `<li><a href="${href}" rel="me noopener">${label}</a></li>`).join("\n")}
 </ul>
 </div>
 ${renderFooter(new Date(lastModified).getUTCFullYear())}

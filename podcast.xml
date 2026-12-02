@@ -6,7 +6,7 @@
 <atom:link href="https://carenella1.github.io/podcast.xml" rel="self" type="application/rss+xml"/>
 <language>en-us</language>
 <copyright>© 2026 Chase Arenella</copyright>
-<lastBuildDate>Sun, 15 Nov 2026 13:16:36 GMT</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 00:52:09 GMT</lastBuildDate>
 <description>Short audio editions of Chase Arenella's articles on AI-augmented leadership, agile systems thinking, decision-making, and what competitive gaming and sports teach about leading teams.</description>
 <itunes:summary>Short audio editions of Chase Arenella's articles on AI-augmented leadership, agile systems thinking, decision-making, and what competitive gaming and sports teach about leading teams.</itunes:summary>
 <itunes:author>Chase Arenella</itunes:author>
@@ -23,6 +23,19 @@
 </itunes:category>
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
+<item>
+<title>Bench Depth: The Leadership Metaphor Most Teams Get Backwards</title>
+<link>https://carenella1.github.io/articles/21-bench-depth-the-leadership-metaphor-most-get.html</link>
+<guid isPermaLink="false">https://carenella1.github.io/articles/21-bench-depth-the-leadership-metaphor-most-get.html#podcast</guid>
+<pubDate>Wed, 02 Dec 2026 00:52:09 GMT</pubDate>
+<description><![CDATA[Star players win games. Deep benches win seasons. Here's why redundancy beats heroics as a leadership strategy. Read the full article: https://carenella1.github.io/articles/21-bench-depth-the-leadership-metaphor-most-get.html]]></description>
+<itunes:summary><![CDATA[Star players win games. Deep benches win seasons. Here's why redundancy beats heroics as a leadership strategy.]]></itunes:summary>
+<itunes:author>Chase Arenella</itunes:author>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+<enclosure url="https://carenella1.github.io/assets/audio/21-bench-depth-the-leadership-metaphor-most-get.mp3" length="2468012" type="audio/mpeg"/>
+<itunes:duration>0</itunes:duration>
+</item>
 <item>
 <title>Timeout Culture: What Coaches Understand About Killing a Bad Pattern Early</title>
 <link>https://carenella1.github.io/articles/20-timeout-culture-what-coaches-understand-about.html</link>

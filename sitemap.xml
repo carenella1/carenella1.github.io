@@ -131,7 +131,7 @@
 
   <url>
     <loc>https://carenella1.github.io/chase-scott-arenella.html</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -527,5 +527,12 @@
     <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://carenella1.github.io/articles/21-bench-depth-the-leadership-metaphor-most-get.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <lastmod>2026-12-02</lastmod>
   </url>
 </urlset>

@@ -131,6 +131,38 @@
     </video:video>
   </url>
   <url>
+    <loc>https://carenella1.github.io/videos/short-guide-wip-limits.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/561b0Iq7KM4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Chase Arenella — WIP Limits: Why Starting Less Makes Teams Finish Faster</video:title>
+      <video:description>A work-in-progress limit caps how many items your team has in motion. Here&apos;s why fewer open items means faster finishes, and how to set your first limit.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/561b0Iq7KM4</video:player_loc>
+      <video:duration>42</video:duration>
+      <video:publication_date>2026-12-05T21:40:43.539Z</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://carenella1.github.io/">Chase Arenella</video:uploader>
+    </video:video>
+    <image:image><image:loc>https://carenella1.github.io/assets/images/generated/chase-arenella-short-guide-wip-limits-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://carenella1.github.io/assets/images/generated/chase-arenella-short-guide-wip-limits-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://carenella1.github.io/assets/images/generated/chase-arenella-short-guide-wip-limits-3.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://carenella1.github.io/videos/short-article-21-bench-depth-the-leadership-metaphor-most-get.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/NKEAsuugJIQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Chase Arenella — Bench Depth: Why Star-Dependent Teams Are Fragile</video:title>
+      <video:description>Why routing critical work through one star concentrates risk, and how leaders build real bench depth before a crisis forces them to use it.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/NKEAsuugJIQ</video:player_loc>
+      <video:duration>45</video:duration>
+      <video:publication_date>2026-12-05T21:39:23.055Z</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://carenella1.github.io/">Chase Arenella</video:uploader>
+    </video:video>
+    <image:image><image:loc>https://carenella1.github.io/assets/images/generated/chase-arenella-short-article-21-bench-depth-the-leadership-metaphor-most-get-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://carenella1.github.io/assets/images/generated/chase-arenella-short-article-21-bench-depth-the-leadership-metaphor-most-get-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://carenella1.github.io/assets/images/generated/chase-arenella-short-article-21-bench-depth-the-leadership-metaphor-most-get-3.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://carenella1.github.io/videos/short-article-01-who-is-chase-arenella.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/gqMItb74F6I/hqdefault.jpg</video:thumbnail_loc>

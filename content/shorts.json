@@ -1183,5 +1183,70 @@
     ],
     "durationSeconds": 43,
     "uploadDate": "2026-11-27T22:28:31.010Z"
+  },
+  {
+    "key": "article-21-bench-depth-the-leadership-metaphor-most-get",
+    "videoId": "NKEAsuugJIQ",
+    "title": "Bench Depth: Why Star-Dependent Teams Are Fragile",
+    "hook": "Your best player might be your biggest risk",
+    "captions": [
+      "Star-dependent teams are fragile",
+      "Routing work to one hero = risk",
+      "Depth is redundancy with competence",
+      "Build the bench before the crisis",
+      "Give backups real reps",
+      "An untested bench is a guess"
+    ],
+    "description": "Why routing critical work through one star concentrates risk, and how leaders build real bench depth before a crisis forces them to use it.",
+    "sourceUrl": "https://carenella1.github.io/articles/21-bench-depth-the-leadership-metaphor-most-get.html",
+    "sourceKind": "essay",
+    "images": [
+      {
+        "file": "generated/chase-arenella-short-article-21-bench-depth-the-leadership-metaphor-most-get-1.jpg",
+        "alt": "A single spotlight shining on one empty chair on a dark stage, with rows of unlit chairs fading into shadow behind it (Chase Arenella)"
+      },
+      {
+        "file": "generated/chase-arenella-short-article-21-bench-depth-the-leadership-metaphor-most-get-2.jpg",
+        "alt": "An empty basketball bench beside a polished court, a row of folded towels and water bottles waiting under bright arena lights (Chase Arenella)"
+      },
+      {
+        "file": "generated/chase-arenella-short-article-21-bench-depth-the-leadership-metaphor-most-get-3.jpg",
+        "alt": "A quiet practice field at dawn with scattered training cones, a ball rack, and dew on the grass before anyone arrives (Chase Arenella)"
+      }
+    ],
+    "durationSeconds": 45,
+    "uploadDate": "2026-12-05T21:39:23.055Z"
+  },
+  {
+    "key": "guide-wip-limits",
+    "videoId": "561b0Iq7KM4",
+    "title": "WIP Limits: Why Starting Less Makes Teams Finish Faster",
+    "hook": "Start less work. Finish it sooner.",
+    "captions": [
+      "A WIP limit caps work in motion",
+      "Starting is cheap, finishing pays",
+      "Cycle time = WIP ÷ throughput",
+      "Start near your team size",
+      "Stage full? Finish before pulling"
+    ],
+    "description": "A work-in-progress limit caps how many items your team has in motion. Here's why fewer open items means faster finishes, and how to set your first limit.",
+    "sourceUrl": "https://chasearenella.com/wip-limits/",
+    "sourceKind": "guide",
+    "images": [
+      {
+        "file": "generated/chase-arenella-short-guide-wip-limits-1.jpg",
+        "alt": "A crowded office whiteboard covered in overlapping colorful sticky notes, many curling at the edges, under harsh fluorescent light in an empty meeting room (Chase Arenella)"
+      },
+      {
+        "file": "generated/chase-arenella-short-guide-wip-limits-2.jpg",
+        "alt": "A quiet desk with a single closed laptop, a neat stack of finished folders, and a coffee mug, lit by soft morning light through a window (Chase Arenella)"
+      },
+      {
+        "file": "generated/chase-arenella-short-guide-wip-limits-3.jpg",
+        "alt": "A clean kanban board with three columns of blank sticky notes, one column holding only a few cards, mounted on a brick wall in a bright studio (Chase Arenella)"
+      }
+    ],
+    "durationSeconds": 42,
+    "uploadDate": "2026-12-05T21:40:43.539Z"
   }
 ]

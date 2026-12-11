@@ -1248,5 +1248,38 @@
     ],
     "durationSeconds": 42,
     "uploadDate": "2026-12-05T21:40:43.539Z"
+  },
+  {
+    "key": "guide-second-order-thinking",
+    "videoId": "g2Ezx9T5uH0",
+    "title": "Second-Order Thinking: Ask \"And Then What?\" Twice",
+    "hook": "Today's fix can become next month's problem",
+    "captions": [
+      "Deadline slips: add weekend work",
+      "Then what? Fatigue, then defects",
+      "Trace effects onto other people",
+      "Write the decision in one sentence",
+      "Ask \"and then what?\" twice",
+      "Stop at two or three steps"
+    ],
+    "description": "Second-order thinking means asking \"and then what?\" before you decide. Here's a five-minute check to catch the effects that follow your first result.",
+    "sourceUrl": "https://chasearenella.com/second-order-thinking/",
+    "sourceKind": "guide",
+    "images": [
+      {
+        "file": "generated/chase-arenella-short-guide-second-order-thinking-1.jpg",
+        "alt": "An empty open-plan office on a weekend afternoon, chairs pushed back from desks, cold coffee cups and scattered papers under dim overhead lights (Chase Arenella)"
+      },
+      {
+        "file": "generated/chase-arenella-short-guide-second-order-thinking-2.jpg",
+        "alt": "A wall calendar with several dates circled in red marker beside a cluttered desk holding a crumpled pile of discarded notes and an empty energy drink can (Chase Arenella)"
+      },
+      {
+        "file": "generated/chase-arenella-short-guide-second-order-thinking-3.jpg",
+        "alt": "A single notebook lying open on a wooden table with a pen across it, arrows sketched between blank boxes, soft morning light from a nearby window (Chase Arenella)"
+      }
+    ],
+    "durationSeconds": 43,
+    "uploadDate": "2026-12-11T06:53:45.307Z"
   }
 ]

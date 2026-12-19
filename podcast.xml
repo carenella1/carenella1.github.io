@@ -6,7 +6,7 @@
 <atom:link href="https://carenella1.github.io/podcast.xml" rel="self" type="application/rss+xml"/>
 <language>en-us</language>
 <copyright>© 2026 Chase Arenella</copyright>
-<lastBuildDate>Wed, 02 Dec 2026 00:52:09 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 01:48:17 GMT</lastBuildDate>
 <description>Short audio editions of Chase Arenella's articles on AI-augmented leadership, agile systems thinking, decision-making, and what competitive gaming and sports teach about leading teams.</description>
 <itunes:summary>Short audio editions of Chase Arenella's articles on AI-augmented leadership, agile systems thinking, decision-making, and what competitive gaming and sports teach about leading teams.</itunes:summary>
 <itunes:author>Chase Arenella</itunes:author>
@@ -23,6 +23,19 @@
 </itunes:category>
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
+<item>
+<title>What an AI-Generated Visual Identity Taught Me About Systems Thinking</title>
+<link>https://carenella1.github.io/articles/22-what-an-ai-generated-visual-identity-taught.html</link>
+<guid isPermaLink="false">https://carenella1.github.io/articles/22-what-an-ai-generated-visual-identity-taught.html#podcast</guid>
+<pubDate>Wed, 16 Dec 2026 01:48:17 GMT</pubDate>
+<description><![CDATA[Building an AI-generated visual identity layer turned into a lesson in constraints, iteration, and treating creative work like engineering. Read the full article: https://carenella1.github.io/articles/22-what-an-ai-generated-visual-identity-taught.html]]></description>
+<itunes:summary><![CDATA[Building an AI-generated visual identity layer turned into a lesson in constraints, iteration, and treating creative work like engineering.]]></itunes:summary>
+<itunes:author>Chase Arenella</itunes:author>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+<enclosure url="https://carenella1.github.io/assets/audio/22-what-an-ai-generated-visual-identity-taught.mp3" length="2455724" type="audio/mpeg"/>
+<itunes:duration>153</itunes:duration>
+</item>
 <item>
 <title>Bench Depth: The Leadership Metaphor Most Teams Get Backwards</title>
 <link>https://carenella1.github.io/articles/21-bench-depth-the-leadership-metaphor-most-get.html</link>

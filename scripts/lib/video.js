@@ -36,16 +36,7 @@ async function resolveFont() {
   return fallbacks.find((p) => fs.existsSync(p)) || null;
 }
 
-function escapeDrawtext(text) {
-  // The text value is wrapped in single quotes (see buildFilterComplex), and
-  // ffmpeg's filter-string quoting protects every special character
-  // (including ':') once inside single quotes — the ONLY thing that needs
-  // handling is a literal single quote itself, via the standard
-  // close-quote / escaped-quote / reopen-quote sequence: '\''
-  return String(text).replace(/'/g, "'\\''");
-}
-
-function buildFilterComplex({ imageCount, perImageDuration, fontPath, titleText }) {
+function buildFilterComplex({ imageCount, perImageDuration, fontPath, titleFile }) {
   const zoomFrames = Math.max(1, Math.round(perImageDuration * FPS));
   // Scale the per-frame increment to the image's actual on-screen duration so
   // the zoom animates smoothly across the FULL segment and lands on MAX_ZOOM
@@ -75,8 +66,11 @@ function buildFilterComplex({ imageCount, perImageDuration, fontPath, titleText 
   let graph = perStream.join(";\n") + `;\n${concatInputs}concat=n=${imageCount}:v=1:a=0[vconcat]`;
 
   if (fontPath) {
-    const safeText = escapeDrawtext(titleText);
-    graph += `;\n[vconcat]drawtext=fontfile='${fontPath}':text='${safeText}':x=40:y=h-th-40:fontsize=36:fontcolor=white:box=1:boxcolor=black@0.5:boxborderw=12[vout]`;
+    // The title goes through textfile=, never text=: ffmpeg parses a filter
+    // string twice, so a ':' in an inline title ended the text option even
+    // inside quotes and failed the whole render ("Bench Depth: ...").
+    // expansion=none keeps '%' and '\' in a title literal too.
+    graph += `;\n[vconcat]drawtext=fontfile='${fontPath}':textfile='${titleFile}':expansion=none:x=40:y=h-th-40:fontsize=36:fontcolor=white:box=1:boxcolor=black@0.5:boxborderw=12[vout]`;
   } else {
     graph += `;\n[vconcat]null[vout]`;
   }
@@ -97,14 +91,16 @@ async function renderSlideshow({ images, audioPath, outPath, titleText }) {
     imageInputArgs.push("-loop", "1", "-t", String(perImageDuration), "-i", path.join("assets", "images", img));
   }
 
+  fs.mkdirSync(path.dirname(outPath), { recursive: true });
+  const titleFile = `${outPath}.title.txt`;
+  fs.writeFileSync(titleFile, titleText);
+
   const filterComplex = buildFilterComplex({
     imageCount: images.length,
     perImageDuration,
     fontPath,
-    titleText,
+    titleFile,
   });
-
-  fs.mkdirSync(path.dirname(outPath), { recursive: true });
 
   const audioInputIndex = images.length; // narration is the last -i argument
   const args = [
@@ -139,4 +135,4 @@ function pickSlideshowImages(rotation, pillar, count) {
   return picked;
 }
 
-module.exports = { pickSlideshowImages, FPS, MAX_ZOOM, getAudioDuration, resolveFont, escapeDrawtext, buildFilterComplex, renderSlideshow };
+module.exports = { pickSlideshowImages, FPS, MAX_ZOOM, getAudioDuration, resolveFont, buildFilterComplex, renderSlideshow };

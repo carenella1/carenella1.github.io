@@ -1281,5 +1281,71 @@
     ],
     "durationSeconds": 43,
     "uploadDate": "2026-12-11T06:53:45.307Z"
+  },
+  {
+    "key": "article-22-what-an-ai-generated-visual-identity-taught",
+    "videoId": "40cY6lRc2no",
+    "title": "Treat Creative Work Like a System: Constraints, Loops, Spec",
+    "hook": "No constraints isn't creative freedom",
+    "captions": [
+      "No constraints = endless search",
+      "Prompts are inputs, outputs are tests",
+      "Set rules before you generate",
+      "Change one variable per loop",
+      "The deliverable is the spec",
+      "Artifact vs. system"
+    ],
+    "description": "Building a visual identity with AI taught one lesson: constraints first, loops not single shots, and a reusable spec as the real deliverable.",
+    "sourceUrl": "https://carenella1.github.io/articles/22-what-an-ai-generated-visual-identity-taught.html",
+    "sourceKind": "essay",
+    "images": [
+      {
+        "file": "generated/chase-arenella-short-article-22-what-an-ai-generated-visual-identity-taught-1.jpg",
+        "alt": "An empty design studio desk at dawn with neatly arranged color swatch cards, a ruler, and sharpened pencils laid out in a precise grid (Chase Arenella)"
+      },
+      {
+        "file": "generated/chase-arenella-short-article-22-what-an-ai-generated-visual-identity-taught-2.jpg",
+        "alt": "A whiteboard in a quiet office covered in arrows and looping diagram lines, with a single marker resting on the tray below (Chase Arenella)"
+      },
+      {
+        "file": "generated/chase-arenella-short-article-22-what-an-ai-generated-visual-identity-taught-3.jpg",
+        "alt": "A clean workbench holding a bound binder of blueprints beside a stack of identical printed sample cards, lit by a warm desk lamp (Chase Arenella)"
+      }
+    ],
+    "durationSeconds": 43,
+    "uploadDate": "2026-12-20T18:14:51.715Z"
+  },
+  {
+    "key": "guide-how-to-run-a-weekly-review",
+    "videoId": "nh-IbPJLneg",
+    "title": "How to Run a 15-Minute Weekly Team Review That Decides",
+    "hook": "No decision? It was just a status update",
+    "captions": [
+      "Status update vs. real review",
+      "Send numbers a day ahead",
+      "3 min: same three metrics",
+      "3 min: name the surprise",
+      "6 min: keep, change, or stop one thing",
+      "3 min: owner and check date"
+    ],
+    "description": "A fixed fifteen-minute agenda that turns your weekly team meeting from a status update into one clear decision with an owner and a check date.",
+    "sourceUrl": "https://chasearenella.com/how-to-run-a-weekly-review/",
+    "sourceKind": "guide",
+    "images": [
+      {
+        "file": "generated/chase-arenella-short-guide-how-to-run-a-weekly-review-1.jpg",
+        "alt": "An empty conference room in morning light, chairs pushed neatly under a long table, a single closed notebook and pen placed at the head seat (Chase Arenella)"
+      },
+      {
+        "file": "generated/chase-arenella-short-guide-how-to-run-a-weekly-review-2.jpg",
+        "alt": "A whiteboard divided into three blank columns with colored sticky notes clustered beneath each, markers resting on the tray, in a quiet office corner (Chase Arenella)"
+      },
+      {
+        "file": "generated/chase-arenella-short-guide-how-to-run-a-weekly-review-3.jpg",
+        "alt": "A wall calendar with one date circled in red marker, a small desk clock beside it, on a tidy wooden desk near a window (Chase Arenella)"
+      }
+    ],
+    "durationSeconds": 41,
+    "uploadDate": "2026-12-20T18:16:15.681Z"
   }
 ]

@@ -1347,5 +1347,38 @@
     ],
     "durationSeconds": 41,
     "uploadDate": "2026-12-20T18:16:15.681Z"
+  },
+  {
+    "key": "guide-callouts-team-communication",
+    "videoId": "j1a6GavO-aU",
+    "title": "How to Give a Callout: What, Where, How Much, What Next",
+    "hook": "Stop making your team guess what matters",
+    "captions": [
+      "Vague updates make people guess",
+      "A callout is built for action",
+      "What and where",
+      "How much: size or urgency",
+      "What next: your intent or ask",
+      "Get it echoed back"
+    ],
+    "description": "Borrowed from competitive gaming: a callout says what you see, where, how much, and what happens next, so your team can act on the same picture.",
+    "sourceUrl": "https://chasearenella.com/callouts-team-communication/",
+    "sourceKind": "guide",
+    "images": [
+      {
+        "file": "generated/chase-arenella-short-guide-callouts-team-communication-1.jpg",
+        "alt": "A gaming desk at night with a headset resting beside a keyboard, a paused game glowing on the monitor with no visible text, colored light spilling across the desk (Chase Arenella)"
+      },
+      {
+        "file": "generated/chase-arenella-short-guide-callouts-team-communication-2.jpg",
+        "alt": "An empty operations room with rows of dark desks, coffee mugs, and a large wall of blank monitors casting a soft blue glow late at night (Chase Arenella)"
+      },
+      {
+        "file": "generated/chase-arenella-short-guide-callouts-team-communication-3.jpg",
+        "alt": "A quiet meeting room with a whiteboard covered in colorful sticky notes, a marker resting on the tray, and empty chairs pushed neatly around the table (Chase Arenella)"
+      }
+    ],
+    "durationSeconds": 40,
+    "uploadDate": "2026-12-22T20:06:58.370Z"
   }
 ]

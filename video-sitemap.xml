@@ -170,6 +170,22 @@
     </video:video>
   </url>
   <url>
+    <loc>https://carenella1.github.io/videos/short-guide-bottlenecks-theory-of-constraints.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/q5WheLOPHCM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Chase Arenella — Bottlenecks: Why Speeding Up Other Steps Doesn&apos;t Help</video:title>
+      <video:description>A bottleneck is the one step that caps your team&apos;s output. Learn why speeding up other steps fails and how to find and fix the real constraint.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/q5WheLOPHCM</video:player_loc>
+      <video:duration>45</video:duration>
+      <video:publication_date>2026-12-31T20:46:20.471Z</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://carenella1.github.io/">Chase Arenella</video:uploader>
+    </video:video>
+    <image:image><image:loc>https://carenella1.github.io/assets/images/generated/chase-arenella-short-guide-bottlenecks-theory-of-constraints-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://carenella1.github.io/assets/images/generated/chase-arenella-short-guide-bottlenecks-theory-of-constraints-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://carenella1.github.io/assets/images/generated/chase-arenella-short-guide-bottlenecks-theory-of-constraints-3.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://carenella1.github.io/videos/short-guide-callouts-team-communication.html</loc>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/j1a6GavO-aU/hqdefault.jpg</video:thumbnail_loc>

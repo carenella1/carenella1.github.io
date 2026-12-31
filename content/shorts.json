@@ -1380,5 +1380,38 @@
     ],
     "durationSeconds": 40,
     "uploadDate": "2026-12-22T20:06:58.370Z"
+  },
+  {
+    "key": "guide-bottlenecks-theory-of-constraints",
+    "videoId": "q5WheLOPHCM",
+    "title": "Bottlenecks: Why Speeding Up Other Steps Doesn't Help",
+    "hook": "Twice as fast. Same output. Here's why.",
+    "captions": [
+      "The slowest step sets the pace",
+      "Faster devs, same releases",
+      "Upstream speed just grows the queue",
+      "Look where work sits idle",
+      "Protect and boost the constraint",
+      "Fix it, and the constraint moves"
+    ],
+    "description": "A bottleneck is the one step that caps your team's output. Learn why speeding up other steps fails and how to find and fix the real constraint.",
+    "sourceUrl": "https://chasearenella.com/bottlenecks-theory-of-constraints/",
+    "sourceKind": "guide",
+    "images": [
+      {
+        "file": "generated/chase-arenella-short-guide-bottlenecks-theory-of-constraints-1.jpg",
+        "alt": "A narrow highway on-ramp at dusk with a long line of stopped cars' glowing taillights stretching back toward the horizon, while the road beyond flows open and empty (Chase Arenella)"
+      },
+      {
+        "file": "generated/chase-arenella-short-guide-bottlenecks-theory-of-constraints-2.jpg",
+        "alt": "An office desk buried under tall, uneven stacks of paper folders and binders waiting beside a single rubber stamp, lit by a lone desk lamp in a dim room (Chase Arenella)"
+      },
+      {
+        "file": "generated/chase-arenella-short-guide-bottlenecks-theory-of-constraints-3.jpg",
+        "alt": "A factory assembly line viewed from above, with boxes crowded tightly before one machine while the conveyor belt after it runs bare and empty under industrial lights (Chase Arenella)"
+      }
+    ],
+    "durationSeconds": 45,
+    "uploadDate": "2026-12-31T20:46:20.471Z"
   }
 ]

@@ -5,8 +5,8 @@
 <link>https://carenella1.github.io/</link>
 <atom:link href="https://carenella1.github.io/podcast.xml" rel="self" type="application/rss+xml"/>
 <language>en-us</language>
-<copyright>© 2026 Chase Arenella</copyright>
-<lastBuildDate>Wed, 16 Dec 2026 01:48:17 GMT</lastBuildDate>
+<copyright>© 2027 Chase Arenella</copyright>
+<lastBuildDate>Fri, 01 Jan 2027 14:18:52 GMT</lastBuildDate>
 <description>Short audio editions of Chase Arenella's articles on AI-augmented leadership, agile systems thinking, decision-making, and what competitive gaming and sports teach about leading teams.</description>
 <itunes:summary>Short audio editions of Chase Arenella's articles on AI-augmented leadership, agile systems thinking, decision-making, and what competitive gaming and sports teach about leading teams.</itunes:summary>
 <itunes:author>Chase Arenella</itunes:author>
@@ -23,6 +23,19 @@
 </itunes:category>
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit>
+<item>
+<title>Range Over Specialization: Why a Creative Outlet Sharpens Leadership Judgment</title>
+<link>https://carenella1.github.io/articles/23-range-over-specialization-why-a-creative.html</link>
+<guid isPermaLink="false">https://carenella1.github.io/articles/23-range-over-specialization-why-a-creative.html#podcast</guid>
+<pubDate>Fri, 01 Jan 2027 14:18:52 GMT</pubDate>
+<description><![CDATA[Deliberately maintaining a creative, exploratory outlet isn't a distraction from serious leadership work. It's how judgment gets built. Read the full article: https://carenella1.github.io/articles/23-range-over-specialization-why-a-creative.html]]></description>
+<itunes:summary><![CDATA[Deliberately maintaining a creative, exploratory outlet isn't a distraction from serious leadership work. It's how judgment gets built.]]></itunes:summary>
+<itunes:author>Chase Arenella</itunes:author>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+<enclosure url="https://carenella1.github.io/assets/audio/23-range-over-specialization-why-a-creative.mp3" length="2297900" type="audio/mpeg"/>
+<itunes:duration>144</itunes:duration>
+</item>
 <item>
 <title>What an AI-Generated Visual Identity Taught Me About Systems Thinking</title>
 <link>https://carenella1.github.io/articles/22-what-an-ai-generated-visual-identity-taught.html</link>
@@ -47,7 +60,7 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:explicit>false</itunes:explicit>
 <enclosure url="https://carenella1.github.io/assets/audio/21-bench-depth-the-leadership-metaphor-most-get.mp3" length="2468012" type="audio/mpeg"/>
-<itunes:duration>0</itunes:duration>
+<itunes:duration>154</itunes:duration>
 </item>
 <item>
 <title>Timeout Culture: What Coaches Understand About Killing a Bad Pattern Early</title>
@@ -60,7 +73,7 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:explicit>false</itunes:explicit>
 <enclosure url="https://carenella1.github.io/assets/audio/20-timeout-culture-what-coaches-understand-about.mp3" length="2121644" type="audio/mpeg"/>
-<itunes:duration>0</itunes:duration>
+<itunes:duration>133</itunes:duration>
 </item>
 <item>
 <title>Scrims, Not Status Meetings: A Better Model for Team Retrospectives</title>
